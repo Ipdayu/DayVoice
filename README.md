@@ -6,15 +6,18 @@ Mengubah script menjadi suara bahasa Indonesia dengan [VoxCPM2](https://github.c
 
 1. Di Colab, pilih **Runtime > Change runtime type > T4 GPU**, lalu **Runtime > Run all**.
 2. Izinkan akses Google Drive, lalu buka tautan aplikasi yang muncul di paling bawah.
-3. Tempel script, satu dialog per baris:
+3. Tempel script atau ambil dari file .txt, lalu klik **Lanjut**. Satu dialog per baris:
 
    ```text
    Budi: Selamat pagi semuanya!
    Sari (ceria): Pagi, Budi!
    ```
 
-4. Beri tiap tokoh suara, dari deskripsi atau rekaman 10-20 detik.
-5. Uji satu dialog per tokoh. Kalau cocok, klik **Buat semua**.
+   Script ElevenLabs (`01-budi.mp3`, lalu `[whispers] dialog` di bawahnya) juga terbaca.
+4. Untuk tiap tokoh, klik **Buat 3 contoh suara**, dengarkan, lalu **Pakai** satu. Rekaman 10-20 detik juga bisa dipakai.
+5. Klik **Uji 1 dialog per tokoh**. Kalau cocok, klik **Buat semua**. Dialog yang kurang pas bisa diulang dengan **Ulangi**.
+
+Kalau halaman tertutup atau dimuat ulang, pekerjaan terakhir dilanjutkan.
 
 Hasil tersimpan berurutan di Google Drive: `DayVoice/4-suara/Eps 01/01_Budi.wav`, `02_Sari.wav`, dan seterusnya.
 
