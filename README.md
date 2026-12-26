@@ -16,7 +16,7 @@ Mengubah script menjadi suara bahasa Indonesia dengan [VoxCPM2](https://github.c
    Script ElevenLabs (`01-budi.mp3`, lalu `[whispers] dialog` di bawahnya) juga terbaca.
 
    Untuk mengikuti waktu video, tulis `[WAKTU: 0-4 detik]` di atas dialognya. Keterangan lain dalam `[ ]` tidak dibacakan.
-4. Untuk tiap tokoh, klik **Buat 3 contoh suara**, dengarkan, lalu **Pakai** satu. Rekaman 10-20 detik juga bisa dipakai. Tokoh yang berbisik atau berteriak di script mendapat pilihan suara tambahan, dibuat dari suara biasanya.
+4. Untuk tiap tokoh, klik **Buat 3 contoh suara**, dengarkan, lalu **Pakai** satu. Rekaman 10-20 detik juga bisa dipakai. Bisikan, teriakan, dan emosi lain dibuat otomatis dari suara itu, mengikuti (gaya) di script.
 5. Klik **Uji 1 dialog per tokoh**. Kalau cocok, klik **Buat semua**. Dialog yang kurang pas bisa diulang dengan **Ulangi**.
 6. Klik **Unduh 1 MP3 lengkap** untuk satu episode utuh. Dialog mulai sesuai waktunya; aplikasi memberi tahu bila ada yang tidak muat.
 
