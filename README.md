@@ -14,11 +14,14 @@ Mengubah script menjadi suara bahasa Indonesia dengan [VoxCPM2](https://github.c
    ```
 
    Script ElevenLabs (`01-budi.mp3`, lalu `[whispers] dialog` di bawahnya) juga terbaca.
-4. Untuk tiap tokoh, klik **Buat 3 contoh suara**, dengarkan, lalu **Pakai** satu. Rekaman 10-20 detik juga bisa dipakai.
+
+   Untuk mengikuti waktu video, tulis `[WAKTU: 0-4 detik]` di atas dialognya. Keterangan lain dalam `[ ]` tidak dibacakan.
+4. Untuk tiap tokoh, klik **Buat 3 contoh suara**, dengarkan, lalu **Pakai** satu. Rekaman 10-20 detik juga bisa dipakai. Tokoh yang berbisik atau berteriak di script mendapat pilihan suara tambahan, dibuat dari suara biasanya.
 5. Klik **Uji 1 dialog per tokoh**. Kalau cocok, klik **Buat semua**. Dialog yang kurang pas bisa diulang dengan **Ulangi**.
+6. Klik **Unduh 1 MP3 lengkap** untuk satu episode utuh. Dialog mulai sesuai waktunya; aplikasi memberi tahu bila ada yang tidak muat.
 
 Kalau halaman tertutup atau dimuat ulang, pekerjaan terakhir dilanjutkan.
 
-Hasil tersimpan berurutan di Google Drive: `DayVoice/4-suara/Eps 01/01_Budi.wav`, `02_Sari.wav`, dan seterusnya.
+Hasil tersimpan berurutan di Google Drive: `DayVoice/4-suara/Eps 01/01_Budi.wav`, `02_Sari.wav`, dan seterusnya, ditambah `Eps_01_lengkap.mp3`.
 
 Jangan unggah rekaman suara ke repo ini karena isinya bisa dilihat semua orang.
